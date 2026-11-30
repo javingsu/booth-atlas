@@ -1,7 +1,7 @@
 {
  "version": 2,
- "revision": 104,
- "updatedAt": "2026-11-23T01:14:34.794Z",
+ "revision": 105,
+ "updatedAt": "2026-11-30T01:21:07.433Z",
  "migratedFrom": {
   "origin": "https://booth-atlas-studio.brawnylyric38.chatgpt.site",
   "exportedAt": "2026-11-14T18:37:23.155Z",
@@ -31,29 +31,29 @@
    "name": "네이버 RSS · bmsplan",
    "url": "https://rss.blog.naver.com/bmsplan.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 49,
-   "newThisRun": 0
+   "count": 50,
+   "newThisRun": 1
   },
   {
    "name": "네이버 RSS · groupmco88",
    "url": "https://rss.blog.naver.com/groupmco88.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 21,
-   "newThisRun": 6
+   "count": 24,
+   "newThisRun": 3
   },
   {
    "name": "네이버 RSS · epicdesigngroup_01",
    "url": "https://rss.blog.naver.com/epicdesigngroup_01.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 56,
+   "count": 58,
    "newThisRun": 2
   },
   {
    "name": "네이버 RSS · lf-exhibition",
    "url": "https://rss.blog.naver.com/lf-exhibition.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 7,
-   "newThisRun": 0
+   "count": 8,
+   "newThisRun": 1
   },
   {
    "name": "네이버 RSS · dimca",
@@ -66,13 +66,13 @@
    "name": "부스 시공 블로그",
    "url": "https://kjoung99.tistory.com/rss",
    "status": "공개 RSS 확인",
-   "count": 7,
-   "newThisRun": 0
+   "count": 8,
+   "newThisRun": 1
   },
   {
    "name": "EX Booth",
    "url": "https://exhibition-booth.com/category/designexamples/",
-   "status": "공개 포트폴리오 확인",
+   "status": "수집 실패 · TypeError",
    "count": 10,
    "newThisRun": 0
   },
@@ -101,8 +101,8 @@
    "name": "네이버 RSS · seouladcom88",
    "url": "https://rss.blog.naver.com/seouladcom88.xml",
    "status": "공개 RSS 확인 · 서울부스애드컴",
-   "count": 55,
-   "newThisRun": 5
+   "count": 59,
+   "newThisRun": 4
   },
   {
    "name": "프로디자인그룹",
@@ -122,8 +122,8 @@
    "name": "디온웍스 · 허니콤보드 부스",
    "url": "https://d-onworks.com/portfolio",
    "status": "공개 포트폴리오 확인",
-   "count": 63,
-   "newThisRun": 3
+   "count": 65,
+   "newThisRun": 2
   },
   {
    "name": "Uniplan",
@@ -184,6 +184,15 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-11-30T01:21:07.433Z",
+   "added": 14,
+   "updated": 0,
+   "total": 543,
+   "errors": [
+    "EX Booth: 수집 실패 · TypeError"
+   ]
+  },
   {
    "at": "2026-11-23T01:14:34.794Z",
    "added": 16,
@@ -12509,6 +12518,343 @@
     108,
     110,
     107
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "e741f45e-47b7-4096-b278-36889f522d47",
+   "title": "[전시부스] 생고뱅코리아_블럭부스",
+   "url": "https://blog.naver.com/bmsplan/224491735171",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjVfMjkg/MDAxNzk1NTkzNTA4OTg1.WfTdqCiwh5bjFZpoP-AwDRsjJ0Egp4QeCeoBkn17vJYg.XrC-MKbjZslrDD25Pcn_NVZZl0ElxvrWdVhsPdcC6tAg.JPEG/KakaoTalk_20261125_165651612.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-25T08:00:40.000Z",
+   "sha256": "b6a09a2d6feded8c3843f9cde9f2d9182c042ef6eeafe681f8cdaeec54bbcf09",
+   "phash": "3523871ce14e900678de19cc99641834b27be6c4e4d6ef5ccdcc8f4e8fcc8fc1",
+   "color": [
+    94,
+    95,
+    96
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "7f57e82b-7470-4070-975c-83c5bd167eaf",
+   "title": "WCPEC-9 현대자동차 전시 공간 | 6×7m 바닥 시공",
+   "url": "https://blog.naver.com/groupmco88/224483090099",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMTlfMTM0/MDAxNzk1MDUxMjk2NTg2.K9NGrVRgdn_br79q2llPz0urchCw6AE9a3sPgzzJlKkg.shupMU4inUG7UFLQ9Qi8WarjmkumUQcVa4rm2YldWIMg.JPEG/wcpec-hyundai-flooring-01.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "미분류",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-26T01:00:00.000Z",
+   "sha256": "e16ffb5b52e24e5e638abb9f865f882ec88bce8a13e19822cd7bdc1390d64f49",
+   "phash": "972cf7adffe4dff609f221f23a30c2c9de587052e7c2ec8032ce191d6e3c4646",
+   "color": [
+    125,
+    124,
+    119
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "405faa44-ff9e-48f5-9858-83b109122cf6",
+   "title": "WCPEC-9 포토월·현황판 | 로비 촬영과 행사 안내 공간",
+   "url": "https://blog.naver.com/groupmco88/224483089492",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMTlfMyAg/MDAxNzk1MDUxMjY5MjE2.1zwlPw3cQ-L0xMZM2vwIHniHpkxJCWcfM-g2rqCRcQAg.vXk_6KuRIvtuZ1B99awfJfUcchJuGMx5Q6jJoGoidpEg.JPEG/wcpec-photo-wall-01.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "미분류",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-25T01:00:00.000Z",
+   "sha256": "56d24d429169dfecad27911536886da6b5422c34de45610598d530ca4bb53a9c",
+   "phash": "07c811b031a548cf44e715831a831b2319a31583168b129b0697761bcc349402",
+   "color": [
+    102,
+    122,
+    106
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "74ed6f65-e66b-40fa-8d24-755749ec26f8",
+   "title": "WCPEC-9 포스터 세션 | 42×22m 학술 발표 공간 조성",
+   "url": "https://blog.naver.com/groupmco88/224483088792",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMTlfMTE5/MDAxNzk1MDUxMjM5NzQy.AtdCzbzyQfy9xVT01shjL10Ggghb1YDItQHCiavbMwsg.4SEyqLiscTQYasYAtI621xBo9m-qsFSFkj9DmeYr4Dsg.JPEG/wcpec-poster-session-02.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "미분류",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-24T01:00:00.000Z",
+   "sha256": "09d8699545b57ef995d6316667f007ed5575674a9a8ad5e3f11666d12c61cac9",
+   "phash": "31b1126147b049895008fc017c1f895f8cdd98fff0fef1f86da36ec47d07363e",
+   "color": [
+    113,
+    117,
+    119
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "69c32d05-d74a-4d1c-a3eb-4aef3b5fc5ae",
+   "title": "해외 전시부스 제작 사례｜에픽디자인그룹의 목공부스 디자인과 시공",
+   "url": "https://blog.naver.com/epicdesigngroup_01/224496990831",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjlfMjEz/MDAxNzk1OTMyNzk5ODAz.Z0n3OWBkESt7byswqK268MI34RFFNQ7eSCp_KzdTVmwg.nWtHTpO7GUFUOC-mNNn7uuF_1tWbL_VkG6VzRyjwAwcg.JPEG/%2B%BF%A1%C7%C8%B5%F0%C0%DA%C0%CE%B1%D7%B7%ECCI-600x600%C7%C8%BC%BF-04.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-29T06:47:33.000Z",
+   "sha256": "31c796a0205995a9d38cf6c274ca69be0f18f1a7aa5ee9f67fcfb27600e5d283",
+   "phash": "00000000244634206466645565c775a6063d753c00d302d400d2000000900000",
+   "color": [
+    241,
+    242,
+    246
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "52c0258c-a1f8-42b0-af30-1c0484802ca6",
+   "title": "[해외 행사 부스 / 국내 부스 디자인 소개] 행사 부스 구성 소개 (에픽디자인그룹 부스 제작)",
+   "url": "https://blog.naver.com/epicdesigngroup_01/224492241427",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjVfMTk3/MDAxNzk1NjE0NzUyMjI4.hTRe-9qgwT46Wx3vS1IR6aUDPHyPobpkSQmxYn4nls0g.09K4OvZFNMRXaSBYfYC0Z5L2Pu1O08lAU_21zk1HU-Qg.JPEG/%2B%BF%A1%C7%C8%B5%F0%C0%DA%C0%CE%B1%D7%B7%ECCI-600x600%C7%C8%BC%BF-04.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-25T15:13:42.000Z",
+   "sha256": "31c796a0205995a9d38cf6c274ca69be0f18f1a7aa5ee9f67fcfb27600e5d283",
+   "phash": "00000000244634206466645565c775a6063d753c00d302d400d2000000900000",
+   "color": [
+    241,
+    242,
+    246
+   ],
+   "hashAlgo": "dhash256",
+   "dupOf": "69c32d05-d74a-4d1c-a3eb-4aef3b5fc5ae"
+  },
+  {
+   "id": "b65f100d-94c1-489d-85af-3e123f4fb313",
+   "title": "목공부스 디자인ㆍ시공 사례 ｜EXCO 2023 대한민국 미래모빌리티엑스포",
+   "url": "https://blog.naver.com/lf-exhibition/224497520146",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMzBfMjQw/MDAxNzk1OTY1ODU2Njcy.SbXaswFsiXIpnnOjnxsAmasu6FYcBJO5psH4BWP9nu0g.GwlxbtWfillZlpYB5hTBj2U0tLlsZeey1vNyxV_rGCAg.JPEG/1134.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-29T15:39:30.000Z",
+   "sha256": "133a80d8d6d6c14c5a323cd4f7f13c5c3b9492ad142fad2434a77f9778855679",
+   "phash": "dd50f0289c01990f21f181a5c1e056caf56e5d384d2278ee7ca6073f61f2c1f0",
+   "color": [
+    135,
+    150,
+    165
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "517ebd0b-192c-4515-88ff-a2332ce1d351",
+   "title": "코엑스 국토교통기술대전 2026 부스설치 후기 : 디지털 건축감리시공자동화로봇연구단 전시부스 디자인·제작·시공",
+   "url": "https://kjoung99.tistory.com/465",
+   "image": "https://blog.kakaocdn.net/dn/QZsmi/dJMcaagES2o/VmtaNxOE7Q4BZtWSXO7kH1/img.jpg",
+   "source": "부스 시공 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-25T02:18:01.000Z",
+   "sha256": "bc4311741cb2e8665fa2e6ca04f474a92546d25f455dca0b5b743a1b6eb4f4a8",
+   "phash": "49e46da63da229a201e631c4399959d819d919db258e3f48207901e80ecd601e",
+   "color": [
+    120,
+    108,
+    106
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "5199fe49-dd6e-4803-a7fb-b9c68b03faec",
+   "title": "목공부스 킨텍스ㅣH2MEET(World Hydrogen EXPO 2026)ㅣEBARA",
+   "url": "https://blog.naver.com/seouladcom88/224494251428",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjdfMjk0/MDAxNzk1NzQxMjczNTU3.J6X7qbPcxY2ZPQufQbbbvkdA5udUqHE4sDiy_lN2qCUg.UnQzExchdZbAvEFdRD_IjtWeDdCl1WEE5U7ck9GWuycg.PNG/image.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-27T01:32:14.000Z",
+   "sha256": "6f2a9e75b807f13429c43ef0fd6ac68f322c8a4cb499a47454bd92bd585d78a0",
+   "phash": "5e1c27268cfc8c4f1c436f1159b93acd121d1a7618962b86239e289d68466254",
+   "color": [
+    113,
+    114,
+    122
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "7f197a70-a528-4ddb-8433-a923c61bd69e",
+   "title": "한국의 미를 담은 한국관광공사 전시부스 디자인ㅣ2026 코리아 마이스 엑스포",
+   "url": "https://blog.naver.com/seouladcom88/224493198460",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjZfMTEz/MDAxNzk1NjcwNTg1Mjg0.ebBjPCj1MjA6uhBn2XJrat_YxslHn_qc2FsoxQZIKWUg.YpJvQ8XVQycHXQmDhYrB_IeLeUOV2fE4nZotdG_M3CIg.PNG/%BB%E7%B6%F7_%BE%F8%B4%C2_%C7%D1%B1%B9%B0%FC%B1%A4%B0%F8%BB%E7_%C0%FC%BD%C3_%BA%CE%BD%BA.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-26T06:40:22.000Z",
+   "sha256": "c008908df384587f3d0f5bb23c24910c07f287c08d5dce76350b7c0f474e4ad5",
+   "phash": "d945e094f0b66147a97c99b438375e8f2cca48cb525dca6d964c106a1cd51817",
+   "color": [
+    134,
+    130,
+    134
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "7d5ccf94-8ddf-41b5-8139-0fa00f12fbdf",
+   "title": "[목공부스] 킨텍스 ㅣ 2026 K-뷰티엑스포 코리아 ㅣ 링커스글로벌",
+   "url": "https://blog.naver.com/seouladcom88/224493139806",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjZfMTE1/MDAxNzk1NjcyNjU1OTQy.2x0dou49DVNM6qLbhuE_esqWtB-nR3Z-ue7wVzBANnkg.4c3bY6fLMSptDF5xhmcO7CQvq0jD4Wf4XAqh83kaVZog.JPEG/%BC%AD%BF%EF%BA%CE%BD%BA%BE%D6%B5%E5%C4%C4_%BB%E7%C1%F8_20261014_7.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-26T06:05:21.000Z",
+   "sha256": "685210a9ed6492ca79134300da0f8bf8f46c6d106603d9fda646801be2591fc9",
+   "phash": "36e753b2ceb8c8f9c9f03f9707cd42f2c8f0b0a0318c4b8c4b0cff0cc69bfe19",
+   "color": [
+    108,
+    109,
+    111
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "c1e08dd6-925e-4ef3-844f-ccb9fc21cbee",
+   "title": "목공부스 킨텍스ㅣK-BEAUTY EXPO(2026 K-뷰티엑스포 코리아)ㅣ오프뷰티",
+   "url": "https://blog.naver.com/seouladcom88/224484484159",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMjBfNTEg/MDAxNzk1MTM5NTA2NzYy.3f1N6lcxSVggsA95p-UFuPpIhQlM6xxjOHp0cgLJRpAg.EhwwGcbkbXYshzWfsaB49TrYxgf8NnMYJ3316N_qaJEg.JPEG/%BC%AD%BF%EF%BA%CE%BD%BA%BE%D6%B5%E5%C4%C4_%BB%E7%C1%F8_20261014_6.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "publishedAt": "2026-11-24T00:00:00.000Z",
+   "sha256": "7531e704f2e64bd2d4de7f3d7ac8fc616e81061e5d793b413caec04be2be6ea6",
+   "phash": "9a6dba635a52ace6b6c244b69cb29a5a86d68cee865a871e869f844f8eccce8e",
+   "color": [
+    111,
+    98,
+    126
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "be961d02-4ab7-45a1-aef9-e0e7e7a3d17a",
+   "title": "2026 해냄 성장나눔발표회, 허니콤보드로 성장 기록을 잇는 이유",
+   "url": "https://d-onworks.com/portfolio/project-1bff9e78-mwylq0o7",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_11_20_1bff9e78-3c29-40b7-81ec-981c622b73ad/images/photo11_20261120_253302.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "26738430420f3208744b878f7e709a33bf6469e3ec911e89449ae2d6818039a8",
+   "phash": "24fc20fc39046cbc64aca88c308c205c08cd012d01ad01af032703ef4667193e",
+   "color": [
+    92,
+    69,
+    51
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "5d70873b-6d08-4ff7-9ce8-8fa9124e865c",
+   "title": "2026 경남 강소특구 성과확산포럼, 전시 동선을 나눠 설계하는 이유",
+   "url": "https://d-onworks.com/portfolio/project-53cdb383-mwyljvx9",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_11_18_53cdb383-abc6-425e-bb20-43e96e347e35/images/photo11_20261118_701197.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-11-30T01:21:07.433Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "6198769c045b5aefe9da576f639ba691f3120296aa0df8667039f096534b40ab",
+   "phash": "60606e04268426d1309b2c73707234b2307270f27283701330db20b100b5004d",
+   "color": [
+    119,
+    118,
+    120
    ],
    "hashAlgo": "dhash256"
   }
