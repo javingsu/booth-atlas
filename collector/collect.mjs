@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { uid, cleanUrl, classify, resolveCategory, findDuplicate, hamming, colorDiff } from '../lib/library.mjs';
 import { parseFeed, extractImages, extractCards, parseOgImage, parseWpJson } from './parsers.mjs';
+import { classifyWithAi, makeAiFromEnv } from './classify-ai.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DAY = 86400000;
@@ -60,16 +61,29 @@ export async function fingerprint(buf, sharp) {
   return { sha256, phash: hex, color, hashAlgo: 'dhash256' };
 }
 
+// 일시적인 실패(네트워크 끊김·시간 초과·429·5xx)는 잠시 뒤 다시 시도
+export function isTransient(e) {
+  return e && (e.name === 'TypeError' || e.name === 'TimeoutError' || e.status === 429 || (e.status >= 500 && e.status < 600));
+}
+export async function withRetry(fn, { retries = 2, delayMs = 2000 } = {}) {
+  for (let i = 0; ; i++) {
+    try { return await fn(); } catch (e) {
+      if (i >= retries || !isTransient(e)) throw e;
+      if (delayMs) await new Promise((r) => setTimeout(r, delayMs * (i + 1)));
+    }
+  }
+}
+
 async function pool(list, n, fn) {
   let i = 0;
   await Promise.all(Array.from({ length: Math.min(n, list.length) }, async () => { while (i < list.length) { const k = i++; await fn(list[k], k); } }));
 }
 
-export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(ROOT, 'data/library.json'), cfgPath = path.join(ROOT, 'collector/config.json'), now = new Date().toISOString(), sharp = null, log = console.log } = {}) {
+export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(ROOT, 'data/library.json'), cfgPath = path.join(ROOT, 'collector/config.json'), now = new Date().toISOString(), sharp = null, log = console.log, ai = null, retryDelayMs = 2000 } = {}) {
   const lib = JSON.parse(fs.readFileSync(libPath, 'utf8'));
   const cfg = JSON.parse(fs.readFileSync(cfgPath, 'utf8'));
   const ua = cfg.userAgent;
-  const getText = (u) => fetchWithTimeout(fetchImpl, u, { ua });
+  const getText = (u) => withRetry(() => fetchWithTimeout(fetchImpl, u, { ua }), { delayMs: retryDelayMs });
   const relevance = new RegExp(cfg.relevance, 'i');
   const exclude = cfg.exclude ? new RegExp(cfg.exclude, 'i') : null;
   lib.items = lib.items || [];
@@ -110,6 +124,8 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
           tags: [], note: '', favorite: false, manual: false, review: !cls.confident,
           createdAt: now, separateFrom: [],
         };
+        const summary = String(cand.text || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+        if (summary) item.summary = summary;
         if (cls.reason === 'source') item.categoryFrom = 'source';
         const pub = toDate(cand.publishedAt);
         if (pub) item.publishedAt = pub;
@@ -131,7 +147,8 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
   let reclassified = 0;
   for (const x of lib.items) {
     if (x.manual || x.deleted || added.includes(x)) continue;
-    const c = classify(x.title, '', x.category);
+    if (x.categoryFrom === 'ai') continue; // AI가 정한 분류는 키워드 규칙으로 되돌리지 않음
+    const c = classify(x.title, x.summary || '', x.category);
     if (x.categoryFrom === 'source' && (c.reason === 'none' || c.reason === 'info')) continue;
     const cat = resolveCategory(c.category, lib.categoryAliases, lib.categories);
     if (cat !== x.category || x.review !== !c.confident) { x.category = cat; x.review = !c.confident; reclassified++; }
@@ -160,6 +177,7 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
       .sort((a, b) => (addedIds.has(b.id) ? 1 : 0) - (addedIds.has(a.id) ? 1 : 0))
       .slice(0, cfg.hashPerRun || 320);
     let ok = 0;
+    let lost = 0;
     await pool(todo, 6, async (x) => {
       try {
         const buf = await fetchWithTimeout(fetchImpl, x.image, { ua, binary: true, timeoutMs: 15000 });
@@ -168,9 +186,16 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
         Object.assign(x, fp);
         delete x.hashTriedAt;
         ok++;
-      } catch { x.hashTriedAt = now; }
+      } catch (e) {
+        x.hashTriedAt = now;
+        // 원본 이미지가 지워짐(404/410): 직접 정리한 자료가 아니면 비우고 다음 수집 때 원문 대표 이미지를 다시 찾음
+        if ((e.status === 404 || e.status === 410) && !x.manual) {
+          x.image = ''; delete x.imageFrom; delete x.ogTriedAt; delete x.hashTriedAt; x.imageLostAt = now; lost++;
+        }
+      }
     });
-    log(`· 이미지 지문: ${todo.length}건 중 ${ok}건 계산`);
+    log(`· 이미지 지문: ${todo.length}건 중 ${ok}건 계산${lost ? ` · 끊긴 이미지 ${lost}건 정리` : ''}`);
+    if (lost) updated += lost;
   }
   const byId = new Map(lib.items.map((x) => [x.id, x]));
   const rootOf = (x) => { let c = x; for (let i = 0; i < 20 && c.dupOf && byId.has(c.dupOf); i++) c = byId.get(c.dupOf); return c; };
@@ -188,6 +213,17 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
     ...sourceStatus,
     ...cfg.linkOnly.map((s) => ({ name: s.name, url: s.url, status: s.status, count: countFor(lib, s.count) })),
   ];
+  // AI 분류 (키가 있을 때만)
+  if (ai) {
+    const r = await classifyWithAi(lib, {
+      client: ai.client, outputFormat: ai.makeFormat(lib.categories), sharp, now, log,
+      addedIds: new Set(added.map((x) => x.id)), limit: cfg.aiPerRun || 60,
+      fetchImage: (u) => withRetry(() => fetchWithTimeout(fetchImpl, u, { ua, binary: true, timeoutMs: 15000 }), { retries: 1, delayMs: retryDelayMs }),
+    });
+    updated += r.changed;
+    errors.push(...r.errors);
+  }
+
   lib.runs = [{ at: now, added: added.length, updated, total: lib.items.length, errors }, ...(lib.runs || [])].slice(0, 30);
   lib.updatedAt = now;
   lib.revision = (lib.revision || 0) + 1;
@@ -199,5 +235,11 @@ export async function run({ fetchImpl = globalThis.fetch, libPath = path.join(RO
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   let sharp = null;
   try { sharp = (await import('sharp')).default; } catch { console.log('· sharp 없음: 이미지 지문 없이 주소 기준으로만 중복을 확인합니다.'); }
-  await run({ sharp });
+  const ai = await makeAiFromEnv();
+  if (!ai) console.log('· ANTHROPIC_API_KEY 없음: AI 분류 없이 키워드로만 분류합니다.');
+  const { errors } = await run({ sharp, ai });
+  // 워크플로가 이 파일을 보고 ‘수집 실패’ 이슈를 열거나 닫음
+  const errFile = path.join(ROOT, 'collect-errors.md');
+  if (errors.length) fs.writeFileSync(errFile, errors.map((e) => `- ${e}`).join('\n') + '\n');
+  else if (fs.existsSync(errFile)) fs.unlinkSync(errFile);
 }

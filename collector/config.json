@@ -6,6 +6,7 @@
   "ogBackfillPerRun": 25,
   "ogRetryDays": 30,
   "hashPerRun": 320,
+  "aiPerRun": 60,
   "ogSkipHosts": [
     "pinterest.com",
     "behance.net",

@@ -2,3 +2,5 @@ node_modules/
 _site/
 issue-reply.md
 issue-close
+collect-errors.md
+failure.md

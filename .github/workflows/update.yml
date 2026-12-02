@@ -8,7 +8,7 @@ on:
     types: [opened]          # 사이트의 '레퍼런스 추가'·'GitHub에 반영'
   push:
     branches: [main]
-    paths: ['index.html', 'lib/**', 'data/**', '.github/workflows/update.yml']
+    paths: ['index.html', 'app.js', 'app.css', 'lib/**', 'data/**', 'collector/**', 'test/**', '.github/workflows/update.yml']
 
 permissions:
   contents: write   # data/library.json 저장
@@ -36,6 +36,10 @@ jobs:
         with:
           node-version: '22'
 
+      - name: 테스트 (코드 수정 push일 때)
+        if: github.event_name == 'push'
+        run: node test/run_test.mjs
+
       - name: 이슈 라벨 준비
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         env:
@@ -43,14 +47,18 @@ jobs:
         run: |
           gh label create add-reference --color 397c59 --description "사이트에 레퍼런스 추가" --force || true
           gh label create apply-changes --color a3c6b1 --description "사이트에서 만든 변경 반영" --force || true
+          gh label create collect-failure --color d9822b --description "주간 수집 중 오류" --force || true
 
-      - name: 이미지 지문 도구 설치
+      - name: 이미지 지문·AI 분류 도구 설치
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
         continue-on-error: true
-        run: npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.33.5
+        run: npm install --no-save --no-package-lock --no-audit --no-fund sharp@0.33.5 @anthropic-ai/sdk@1.9.0 zod@4.6.7
 
       - name: 레퍼런스 수집
         if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+        env:
+          # 저장소 Settings › Secrets › Actions 에 등록하면 AI 분류 사용 (없으면 키워드 분류만)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node collector/collect.mjs
 
       - name: 이슈 반영
@@ -80,10 +88,25 @@ jobs:
           if [ -f issue-reply.md ]; then gh issue comment "$ISSUE" --body-file issue-reply.md; fi
           if [ -f issue-close ]; then gh issue close "$ISSUE" --reason completed; fi
 
+      - name: 수집 실패 알림
+        if: github.event_name == 'workflow_dispatch' || github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          open=$(gh issue list --label collect-failure --state open --json number --jq '.[0].number // empty')
+          if [ -f collect-errors.md ]; then
+            { echo "이번 주간 수집에서 오류가 났습니다. 출처 사이트 구조가 바뀌었거나 일시적으로 막혔을 수 있습니다."; echo; cat collect-errors.md; echo; echo "실행 기록: $RUN_URL"; } > failure.md
+            if [ -n "$open" ]; then gh issue comment "$open" --body-file failure.md
+            else gh issue create --title "[수집 실패] $(TZ=Asia/Seoul date +'%Y-%m-%d')" --label collect-failure --body-file failure.md; fi
+          elif [ -n "$open" ]; then
+            gh issue close "$open" --comment "다음 수집이 오류 없이 끝나 자동으로 닫습니다. ($RUN_URL)"
+          fi
+
       - name: 사이트 파일 준비
         run: |
           mkdir -p _site
-          cp -r index.html lib data _site/
+          cp -r index.html app.js app.css lib data _site/
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5

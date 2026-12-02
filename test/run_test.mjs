@@ -6,7 +6,8 @@ import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { cleanUrl, urlKey, imageKey, classify, buildGroups, applyOps, findDuplicate } from '../lib/library.mjs';
 import { parseFeed, extractImages, extractCards, parseOgImage } from '../collector/parsers.mjs';
-import { run } from '../collector/collect.mjs';
+import { run, withRetry } from '../collector/collect.mjs';
+import { classifyWithAi, pickTargets, applyAiResult, systemPrompt } from '../collector/classify-ai.mjs';
 import { handleIssue, OPS_MARK } from '../collector/apply-issue.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -174,7 +175,7 @@ await t('수집기 통합 (실제 라이브러리 사본 + 가짜 fetch)', async
   if (ogTarget) routes[ogTarget.url] = '<html><head><meta property="og:image" content="https://www.tn-trussing.com/og/truss.jpg"></head></html>';
   const fetchImpl = fakeFetch(routes);
   const logs = [];
-  const { added, errors, lib } = await run({ fetchImpl, libPath, now: '2026-11-16T00:07:00.000Z', log: (s) => logs.push(s) });
+  const { added, errors, lib } = await run({ fetchImpl, libPath, now: '2026-11-16T00:07:00.000Z', log: (s) => logs.push(s), retryDelayMs: 0 });
   const titles = added.map((x) => x.title).sort();
   assert.deepEqual(titles, ['Island booth with a timber canopy and lit product shelving', '新展示会2026 木工ブース', '블럭부스 견적을 볼 때 확인할 항목', '코리아빌드 2026 | 원목 루버를 살린 9×6m 목공부스 · GROUP MCO', '트러스 I 새로운고객',
     '2099 픽스처박람회 테스트 목공부스', 'Fixture Expo 2099, 테스트', '허니콤보드 테스트 부스, 가벽 배치를 검토하는 이유', 'Fixturebrand IFA 2099', 'Note Design Studio builds brick stand for Vestre at Stockholm Furniture Fair'].sort());
@@ -215,7 +216,7 @@ await t('수집기 통합 (실제 라이브러리 사본 + 가짜 fetch)', async
   // Pinterest·Behance는 원문 요청 안 함
   assert.ok(!fetchImpl.calls.some((u) => /pinterest\.com|behance\.net/.test(u)));
   // 두 번째 실행: 새로 추가 없음 (중복 방지)
-  const second = await run({ fetchImpl: fakeFetch(routes), libPath, now: '2026-11-23T00:07:00.000Z', log: () => {} });
+  const second = await run({ fetchImpl: fakeFetch(routes), libPath, now: '2026-11-23T00:07:00.000Z', log: () => {}, retryDelayMs: 0 });
   assert.equal(second.added.length, 0);
 });
 
@@ -264,6 +265,89 @@ await t('기존 자료 무결성', () => {
   // 동일 원문 주소 중복 없음 (목록 페이지 주소 제외)
   const keys = lib.items.filter((x) => !x.deleted).map((x) => findDuplicate(lib.items.filter((y) => y.id !== x.id && !y.deleted && !y.dupOf && !x.dupOf && !(lib.items.find(z=>z.dupOf===x.id||z.dupOf===y.id))), x, lib.listingUrls)).filter(Boolean);
   console.log('   (참고) 주소·이미지가 겹치는 기존 자료', keys.length, '건');
+});
+
+await t('일시적 오류 재시도', async () => {
+  let n = 0;
+  const ok = await withRetry(async () => { if (++n < 3) throw Object.assign(new Error('fetch failed'), { name: 'TypeError' }); return 'ok'; }, { delayMs: 0 });
+  assert.equal(ok, 'ok');
+  assert.equal(n, 3);
+  let m = 0;
+  await assert.rejects(withRetry(async () => { m++; throw Object.assign(new Error('HTTP 404'), { name: 'HTTPError', status: 404 }); }, { delayMs: 0 }));
+  assert.equal(m, 1); // 404는 다시 시도하지 않음
+  let k = 0;
+  await assert.rejects(withRetry(async () => { k++; throw Object.assign(new Error('HTTP 503'), { status: 503 }); }, { delayMs: 0 }));
+  assert.equal(k, 3);
+});
+
+await t('AI 분류 (가짜 클라이언트)', async () => {
+  const lib = {
+    categories: ['목공부스', '블럭부스', '복합·기타', '미분류', '내가만든분류'], categoryAliases: {},
+    items: [
+      { id: 'n', title: '새 자료', image: 'https://x.com/n.jpg', category: '미분류', review: true },
+      { id: 'r', title: '검토 자료', image: '', category: '미분류', review: true },
+      { id: 'm', title: '직접 정리', category: '미분류', review: true, manual: true },
+      { id: 'd', title: '삭제됨', category: '미분류', review: true, deleted: true },
+      { id: 't', title: '최근 시도', category: '미분류', review: true, aiTriedAt: '2026-11-20T00:00:00Z' },
+      { id: 'ok', title: '확정 자료', category: '목공부스', review: false },
+    ],
+  };
+  const now = '2026-11-30T00:00:00Z';
+  assert.deepEqual(pickTargets(lib, { addedIds: new Set(['n']), now }).map((x) => x.id), ['n', 'r']);
+  assert.match(systemPrompt(lib.categories), /- 내가만든분류: \(사용자가 만든 카테고리\)/);
+  const answers = { '새 자료': { category: '목공부스', confidence: 'high', reason: '합판 마감' }, '검토 자료': { category: '블럭부스', confidence: 'medium', reason: '격자' } };
+  const sent = [];
+  const client = { beta: { messages: { parse: async (req) => {
+    sent.push(req);
+    const text = req.messages[0].content.find((b) => b.type === 'text').text;
+    const title = text.match(/제목: (.+)/)[1];
+    return { stop_reason: 'end_turn', parsed_output: answers[title] };
+  } } } };
+  const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3]);
+  const r = await classifyWithAi(lib, { client, outputFormat: { type: 'json_schema' }, fetchImage: async () => jpeg, addedIds: new Set(['n']), now, log: () => {} });
+  assert.equal(r.tried, 2);
+  assert.equal(r.changed, 2);
+  const n = lib.items.find((x) => x.id === 'n');
+  assert.equal(n.category, '목공부스'); assert.equal(n.review, false); assert.equal(n.categoryFrom, 'ai');
+  const rv = lib.items.find((x) => x.id === 'r');
+  assert.equal(rv.category, '블럭부스'); assert.equal(rv.review, true); // medium은 검토 유지
+  assert.equal(sent[0].model, 'claude-opus-5-5');
+  assert.equal(sent.find((q) => q.messages[0].content[0].type === 'image').messages[0].content[0].source.media_type, 'image/jpeg');
+  assert.ok(sent.some((q) => q.messages[0].content.length === 1)); // 사진 없는 자료는 글만
+  // low·없는 카테고리는 반영하지 않음
+  const y = { id: 'y', category: '미분류', review: true };
+  assert.equal(applyAiResult(y, { category: '블럭부스', confidence: 'low' }, lib, now), false);
+  assert.equal(applyAiResult(y, { category: '없는분류', confidence: 'high' }, lib, now), false);
+  assert.equal(y.category, '미분류');
+  // 키 오류면 즉시 중단하고 오류 한 줄
+  const bad = { beta: { messages: { parse: async () => { throw Object.assign(new Error('invalid x-api-key'), { name: 'AuthenticationError', status: 401 }); } } } };
+  const lib2 = { categories: lib.categories, categoryAliases: {}, items: Array.from({ length: 10 }, (_, i) => ({ id: 'z' + i, title: 'z' + i, category: '미분류', review: true })) };
+  const r2 = await classifyWithAi(lib2, { client: bad, outputFormat: {}, fetchImage: async () => jpeg, now, log: () => {}, concurrency: 1 });
+  assert.equal(r2.errors.length, 1);
+  assert.match(r2.errors[0], /AI 분류 중단 · AuthenticationError 401/);
+});
+
+await t('끊긴 이미지 정리 + AI 단계 연결 (수집기)', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'atlas-'));
+  const libPath = path.join(dir, 'library.json');
+  const base = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/library.json'), 'utf8'));
+  base.items = [
+    { id: 'gone', title: '원본 삭제', url: 'https://a.com/1', image: 'https://a.com/gone.jpg', category: '미분류', review: true, createdAt: '2026-01-01' },
+    { id: 'mine', title: '직접 넣은 이미지', url: 'https://a.com/2', image: 'https://a.com/mine.jpg', category: '목공부스', manual: true, createdAt: '2026-01-01' },
+  ];
+  fs.writeFileSync(libPath, JSON.stringify(base));
+  const fakeSharp = () => { throw new Error('사용되지 않아야 함'); };
+  const seen = [];
+  const ai = { client: { beta: { messages: { parse: async (q) => { seen.push(q); return { stop_reason: 'end_turn', parsed_output: { category: '블럭부스', confidence: 'high', reason: '격자' } }; } } } }, makeFormat: (c) => ({ categories: c }) };
+  const { lib, errors } = await run({ fetchImpl: fakeFetch({}), libPath, now: '2026-11-30T00:07:00.000Z', log: () => {}, sharp: fakeSharp, ai, retryDelayMs: 0 });
+  const gone = lib.items.find((x) => x.id === 'gone');
+  assert.equal(gone.image, '');
+  assert.equal(gone.imageLostAt, '2026-11-30T00:07:00.000Z');
+  assert.equal(lib.items.find((x) => x.id === 'mine').image, 'https://a.com/mine.jpg');
+  assert.equal(seen.length, 1); // 직접 정리한 자료는 AI 대상 아님
+  assert.equal(gone.category, '블럭부스');
+  assert.equal(gone.categoryFrom, 'ai');
+  assert.ok(errors.length > 0); // 출처 접속 실패는 오류로 남음
 });
 
 console.log(`\n${passed}개 테스트 통과`);
