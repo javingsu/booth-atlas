@@ -1,7 +1,7 @@
 {
  "version": 2,
- "revision": 105,
- "updatedAt": "2026-11-30T01:21:07.433Z",
+ "revision": 106,
+ "updatedAt": "2026-12-07T01:18:08.274Z",
  "migratedFrom": {
   "origin": "https://booth-atlas-studio.brawnylyric38.chatgpt.site",
   "exportedAt": "2026-11-14T18:37:23.155Z",
@@ -32,28 +32,28 @@
    "url": "https://rss.blog.naver.com/bmsplan.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
    "count": 50,
-   "newThisRun": 1
+   "newThisRun": 0
   },
   {
    "name": "네이버 RSS · groupmco88",
    "url": "https://rss.blog.naver.com/groupmco88.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
    "count": 24,
-   "newThisRun": 3
+   "newThisRun": 0
   },
   {
    "name": "네이버 RSS · epicdesigngroup_01",
    "url": "https://rss.blog.naver.com/epicdesigngroup_01.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 58,
-   "newThisRun": 2
+   "count": 59,
+   "newThisRun": 1
   },
   {
    "name": "네이버 RSS · lf-exhibition",
    "url": "https://rss.blog.naver.com/lf-exhibition.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 8,
-   "newThisRun": 1
+   "count": 13,
+   "newThisRun": 5
   },
   {
    "name": "네이버 RSS · dimca",
@@ -66,13 +66,13 @@
    "name": "부스 시공 블로그",
    "url": "https://kjoung99.tistory.com/rss",
    "status": "공개 RSS 확인",
-   "count": 8,
-   "newThisRun": 1
+   "count": 11,
+   "newThisRun": 3
   },
   {
    "name": "EX Booth",
    "url": "https://exhibition-booth.com/category/designexamples/",
-   "status": "수집 실패 · TypeError",
+   "status": "공개 포트폴리오 확인",
    "count": 10,
    "newThisRun": 0
   },
@@ -101,7 +101,7 @@
    "name": "네이버 RSS · seouladcom88",
    "url": "https://rss.blog.naver.com/seouladcom88.xml",
    "status": "공개 RSS 확인 · 서울부스애드컴",
-   "count": 59,
+   "count": 63,
    "newThisRun": 4
   },
   {
@@ -115,14 +115,14 @@
    "name": "뚝딱제작소",
    "url": "https://tuktak.kr/",
    "status": "공개 포트폴리오(WordPress) 확인",
-   "count": 30,
-   "newThisRun": 0
+   "count": 31,
+   "newThisRun": 1
   },
   {
    "name": "디온웍스 · 허니콤보드 부스",
    "url": "https://d-onworks.com/portfolio",
    "status": "공개 포트폴리오 확인",
-   "count": 65,
+   "count": 67,
    "newThisRun": 2
   },
   {
@@ -184,6 +184,13 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-07T01:18:08.274Z",
+   "added": 16,
+   "updated": 4,
+   "total": 559,
+   "errors": []
+  },
   {
    "at": "2026-11-30T01:21:07.433Z",
    "added": 14,
@@ -9416,7 +9423,7 @@
    "id": "16727079-0890-4032-8b71-602a9f3ef546",
    "title": "First Curved LED Wall Activation for One Innovation Labs at SupplySide West",
    "url": "https://boothexhibits.com/case-studies/first-curved-led-wall-activation-for-one-innovation-labs-at-supplyside-west/",
-   "image": "",
+   "image": "https://boothexhibits.com/wp-content/uploads/2026/08/OneInnovheader-768x576.webp",
    "source": "Booth Exhibits",
    "category": "미분류",
    "tags": [],
@@ -9427,13 +9434,21 @@
    "createdAt": "2026-11-15T04:14:26.304Z",
    "separateFrom": [],
    "publishedAt": "2026-08-07T17:00:31.000Z",
-   "ogTriedAt": "2026-11-15T04:18:25.761Z"
+   "ogTriedAt": "2026-11-15T04:18:25.761Z",
+   "sha256": "37186ac33addf665d62204ef9fad8f4766a8b7f7625a650f50870f42d55ce8b1",
+   "phash": "4b3d0b35c324ad164d1306f370b361326396639a4138213c24dc0e3d06740695",
+   "color": [
+    104,
+    100,
+    92
+   ],
+   "hashAlgo": "dhash256"
   },
   {
    "id": "76cdbd26-426f-4cbd-8131-cc178268dbea",
    "title": "Elevated Product Demonstration Stand for Pegasus Solar at RE+ 2025",
    "url": "https://boothexhibits.com/case-studies/elevated-product-demonstration-stand-for-pegasus-solar-at-re-2025/",
-   "image": "",
+   "image": "https://boothexhibits.com/wp-content/uploads/2026/08/pegasusheader-1024x576.webp",
    "source": "Booth Exhibits",
    "category": "미분류",
    "tags": [],
@@ -9444,13 +9459,21 @@
    "createdAt": "2026-11-15T04:14:26.304Z",
    "separateFrom": [],
    "publishedAt": "2026-08-07T15:10:46.000Z",
-   "ogTriedAt": "2026-11-15T04:18:25.761Z"
+   "ogTriedAt": "2026-11-15T04:18:25.761Z",
+   "sha256": "5ad3b83fa1f16c9addc6b584da48981e3836211335114c468cb959284aad4942",
+   "phash": "08fa807ca97d693b306b34da23bab1cae8ca68de69d264e461c4e097c0df43cf",
+   "color": [
+    101,
+    93,
+    90
+   ],
+   "hashAlgo": "dhash256"
   },
   {
    "id": "df61a09f-8c52-42b5-af8b-d9c12b7613c7",
    "title": "Interactive Training and Demo Activation for Amazon at AKA Boule",
    "url": "https://boothexhibits.com/case-studies/interactive-training-and-demo-activation-for-amazon-at-aka-boule/",
-   "image": "",
+   "image": "https://boothexhibits.com/wp-content/uploads/2026/08/Amazonheader-1024x576.webp",
    "source": "Booth Exhibits",
    "category": "미분류",
    "tags": [],
@@ -9461,13 +9484,21 @@
    "createdAt": "2026-11-15T04:14:26.304Z",
    "separateFrom": [],
    "publishedAt": "2026-08-07T12:42:47.000Z",
-   "ogTriedAt": "2026-11-15T04:18:25.761Z"
+   "ogTriedAt": "2026-11-15T04:18:25.761Z",
+   "sha256": "7e74327c4bc4603bc0ff3708ed0c8c7ae05c5f97b3effb1c0e9f12ff6e8051f1",
+   "phash": "ce23ed63e62b66aa663667aa6ae365bb69990d2e0d1c0e3d65dc732d4c1f329e",
+   "color": [
+    145,
+    133,
+    120
+   ],
+   "hashAlgo": "dhash256"
   },
   {
    "id": "6ff7a2cb-84e6-42e6-9e88-891d0f3bfefc",
    "title": "Broekhof sustainable cardboard trade show booth at Global Produce and Floral Show",
    "url": "https://boothexhibits.com/case-studies/sustainable-trade-show-booth-broekhof/",
-   "image": "",
+   "image": "https://boothexhibits.com/wp-content/uploads/2026/04/boothbroekhofsustain-768x576.webp",
    "source": "Booth Exhibits",
    "category": "미분류",
    "tags": [],
@@ -9478,7 +9509,15 @@
    "createdAt": "2026-11-15T04:14:26.304Z",
    "separateFrom": [],
    "publishedAt": "2026-03-19T11:04:11.000Z",
-   "ogTriedAt": "2026-11-15T04:18:25.761Z"
+   "ogTriedAt": "2026-11-15T04:18:25.761Z",
+   "sha256": "4883251e5b0c03b7a631288be71575ace099926b2287c19727ad357ac1fbc8ac",
+   "phash": "40ebe27af274d036d265d9d9f34dd385d387d383d343936e93f03cec7b16d4d4",
+   "color": [
+    132,
+    123,
+    104
+   ],
+   "hashAlgo": "dhash256"
   },
   {
    "id": "5b2a81b5-99ef-4851-af52-221f8005c273",
@@ -12855,6 +12894,405 @@
     119,
     118,
     120
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "865f9969-de3e-4bb2-8f3b-25a9d3a558c7",
+   "title": "에픽디자인그룹 학술대회 패브릭부스 제작 사례｜전시부스 디자인·설치 및 국내외 전시부스 시공",
+   "url": "https://blog.naver.com/epicdesigngroup_01/224502007267",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDNfNiAg/MDAxNzk2MjI2NjI3ODgy.PX6mDw04MHpgfH5_IkYZhzFmde0iNH0U3XE1hcekc2Mg.-IgjrfPvWQf0PbJEHXpggAPAcYDZxSPZPns0PZNGi0og.JPEG/%2B%BF%A1%C7%C8%B5%F0%C0%DA%C0%CE%B1%D7%B7%ECCI-600x600%C7%C8%BC%BF-04.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 전시디자인 및 인테리어 전문 업체 (주)에픽디자인그룹입니다. 이번 포스팅에서는 한국건강검진학회 제12회 추계학술대회와 대한항균요법학회 추계학술대회, 임상생리검사학회, 경기수의컨퍼런스(북부), PRS KOREA 등 다양한 학술대회에서 제작한 패브릭부스 사례를 소개합니다. 학술대회 부스는 기업과 브랜드의 제품 및 서비스를 방문객에게 소개하는 공간입니다. 부스 면적과 행사 목적에 따라 다양한 형태로 구성할 수 있으며 특히 패브릭부스는 간편한 설치와 효율적인 공간 활용이 가능해 여러 학술대회에서 활용되고 있습니다. 패브릭부스는",
+   "publishedAt": "2026-12-02T16:52:32.000Z",
+   "sha256": "31c796a0205995a9d38cf6c274ca69be0f18f1a7aa5ee9f67fcfb27600e5d283",
+   "phash": "00000000244634206466645565c775a6063d753c00d302d400d2000000900000",
+   "color": [
+    241,
+    242,
+    246
+   ],
+   "hashAlgo": "dhash256",
+   "dupOf": "69c32d05-d74a-4d1c-a3eb-4aef3b5fc5ae"
+  },
+  {
+   "id": "c68fcf48-6432-4539-b1d4-97f89a66868f",
+   "title": "목공부스 디자인ㆍ시공 사례 ｜COEX 2024 In-Cosmetics Korea 밴티지 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224506164577",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDZfMTk1/MDAxNzk2NTQzNzEyMjYz.c4A4qTB8zYcW9woL9_C3aZvsqBGA7uzs2afPD8O3q3sg.gQZDkBUfc8tMmf5_3jis1m-C5RXfTyFpqjVuNnmqRTYg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 전시부스 디자인·시공 전문기업 리틀포레스트입니다. 화장품 원료를 소개하는 전시부스는 작은 샘플이 잘 보이는 진열 공간과, 제품에 관해 자세히 이야기할 수 있는 상담 공간이 함께 필요합니다. 한정된 면적 안에서 브랜드의 분위기까지 전달하려면 벽면과 가구의 역할을 세심하게 나누어야 합니다.. 이번에 소개할 현장은 인코스메틱스 코리아 2024에 참가한 밴티지(Vantage Specialty Chemicals) 홍보관입니다. 화이트와 그린, 우드 톤을 조합해 제품 소개와 상담 공간을 구성한 2부스 규모의 목공부스입니다. 전시 ",
+   "publishedAt": "2026-12-06T08:03:28.000Z",
+   "sha256": "961092840ee232d3392a58500c284ea65cf877a4c0ff0f106fad5e9f9de38f8e",
+   "phash": "46c40f50238ac8ec50399a07c68d968e1b0df165972698d68876f1ec7c19cf31",
+   "color": [
+    142,
+    142,
+    139
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "45a00787-4fe6-4bc3-b7cb-19796c07fac0",
+   "title": "블럭부스 디자인ㆍ시공 사례 ｜EXCO 2024 대한민국 국제섬유기계전 한국섬유기계융합연구원 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224505314549",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDVfMjM2/MDAxNzk2NDY1NzI5NTI1.atRM635ZVejIxTbbSGKkhS4NmIGAvmUt8QEa7_qKwN8g.q3av584awhiMwrsCiV1llEi_F_-fkeFfZ08QAttwlC0g.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 실물 장비와 연구 성과를 함께 소개하는 전시부스는 장비를 배치할 자리와 설명을 전달할 공간이 모두 필요합니다. 방문객이 장비를 살펴보고, 관련 자료를 확인한 뒤 담당자와 이야기를 나눌 수 있도록 구성하는 것이 중요합니다. 이번에 소개할 현장은 2024 대한민국 국제섬유기계전에 마련된 한국섬유기계융합연구원(KOTMI) 홍보관입니다. 화이트와 레드를 중심으로 실물 장비, 기술 소개 패널, 영상 화면을 배치한 6부스 규모의 블럭부스입니다. 전시 정보 전시회:",
+   "publishedAt": "2026-12-05T10:23:27.000Z",
+   "sha256": "83d657826d99e3ad98d5c7dda17cbcc885493d19e0000a39154b4b27406e8d3b",
+   "phash": "9199fb0c3e171c5f204d24f5665aa2422a5361d2a0da10da9053613e70f36a43",
+   "color": [
+    119,
+    117,
+    114
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "4d38929f-c66b-4ded-b9b5-f8098f9a94e9",
+   "title": "블럭부스 디자인ㆍ시공 사례 ｜COEX 2024 홈케어ㆍ재활ㆍ복지전시회 한국산업기술시험원 공동관",
+   "url": "https://blog.naver.com/lf-exhibition/224504314175",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMjIx/MDAxNzk2Mzc4MTI2MzY5.Vau-QlH9XaTZng6RZd66KCO6zCEHq2knAEtuj058OzYg.49czmUlvvNM8SSZnLPx2YdKYdgyVq6p_9BaVjcmyWYMg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 여러 기업이 함께 참가하는 공동관은 전체의 통일감과 참여 기업 각각의 홍보 공간을 함께 고려해야 합니다. 공동관의 이름이 잘 보이면서도, 방문객이 관심 있는 기업을 찾고 상담할 수 있어야 하기 때문입니다. 이번에 소개할 현장은 COEX 2024 홈케어·재활·복지전시회에 마련된 한국산업기술시험원(KTL) 공동관입니다. 블루와 화이트를 중심으로 기관 홍보와 참여 기업별 안내 공간을 구성한 6부스 규모의 블럭부스입니다. 전시 정보 전시회: 2024 홈케어·재",
+   "publishedAt": "2026-12-04T10:04:01.000Z",
+   "sha256": "69c0759749c8587e5c726b686e0b479273e82c3ab63f7bbd0971e1883185badf",
+   "phash": "8e0e6c4c2d87ad175f4cd116db578dde99d61dd6461e46bac633c652564edc4f",
+   "color": [
+    108,
+    122,
+    139
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "c579a954-4fe9-42b0-9257-09bc4dae98af",
+   "title": "블럭부스 디자인ㆍ시공 사례 ｜EXCO 제24회 대구국제기계산업대전 두손C&A 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224502917040",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDNfMTM4/MDAxNzk2Mjg2MzA1MDAy.HzWmo8GCgAnIxWvvjSlkjHRnxKW2Mg8g2P7P2E8T-1Eg.dLsIZ-7-4kZth2_KHxAo1wb3PkSEoaGQPgRvs1nmgcUg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 기업의 기술과 솔루션을 소개하는 전시부스는 멀리서 보이는 브랜드 표기부터 내부의 정보 전달 방식까지 함께 고려해야 합니다. 영상 화면과 안내 장비, 방문객 응대 공간을 어떻게 배치할지도 중요한 부분입니다. 이번에 소개할 현장은 제24회 대구국제기계산업대전에 참가한 두손씨앤에이(DUSON C&A)의 6부스 규모 블럭부스입니다. 화이트와 네이비 컬러를 중심으로, 기업 홍보와 방문객 안내에 필요한 요소를 구성한 사례입니다. 전시 정보 전시회: 제24회 대구국",
+   "publishedAt": "2026-12-03T08:32:41.000Z",
+   "sha256": "a6a5d9bbec323dacf3799acaeda8a65ec8c7fe07dd6e2e2b4e38ca4a2982dc4b",
+   "phash": "c4ce066c6d4c79ccd28930efd2ebd3ee73cef2ddd1e7de0fcff03b6c836cf4e7",
+   "color": [
+    147,
+    156,
+    170
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "1dbd0574-19c0-4a05-b3b9-2193510dc7b8",
+   "title": "목공부스 디자인ㆍ시공 사례 ｜EXCO 2023 대한민국 미래모빌리티엑스포(2)",
+   "url": "https://blog.naver.com/lf-exhibition/224500467255",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDFfMzkg/MDAxNzk2MTM3MTcyMzkw.LKtStunmcoi3MfiTHnnqkt30zP-ChMMNtat9ByLmxaYg.bRFdEhyL_9NXEvuUahXHF0PGYxpUBZR_medysdY-zyQg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 전시부스 디자인·시공 전문기업 리틀포레스트입니다. 여러 대의 모빌리티 제품과 관련 설비를 한 공간에 전시하려면 어떻게 구성해야 할까요? 제품마다 충분히 살펴볼 공간을 확보하면서, 기업이 제공하는 서비스까지 연결해 보여주는 것이 중요합니다. 부스 규모가 커질수록 제품 배치와 방문객 동선을 함께 계획해야 하는 이유입니다. 오늘은 리틀포레스트의 2023 대한민국 미래모빌리티엑스포 시공ㆍ디자인 사례중 2번째 부스인 닷스테이션(DOTSTATION) 홍보관을 소개합니다. 전동 스쿠터와 배터리 교환 설비, 영상과 액세서리 전시를 하",
+   "publishedAt": "2026-12-01T15:06:33.000Z",
+   "sha256": "9827b6f01c287839e1dd02f0aff3d3fbe616ee3d90a70452a028178727cabfee",
+   "phash": "96f55591545454fd433f47072f00780ce161b4e7a627a680da9252d0e0d4e0c3",
+   "color": [
+    134,
+    137,
+    145
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "4cd8911a-4c97-4fe1-b3a0-d4ee0db6f2a4",
+   "title": "해외전시회 부스 디자인·시공, 국내 기업이 CES·IBTM·CPHI 나갈 때 꼭 알아야 할 7가지 (2027 트렌드 포함)",
+   "url": "https://kjoung99.tistory.com/469",
+   "image": "https://blog.kakaocdn.net/dn/bmcE5O/dJMcajqXK1q/Bw091KKY69fnKXeoU6IjS0/img.jpg",
+   "source": "부스 시공 블로그",
+   "category": "정보성",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "CES, IBTM, CPHI, MEDICA 등 해외 대표 전시회 참가를 준비하는 국내 기업을 위한 부스 디자인·시공 가이드. 2027 부스 트렌드와 업체 선정 체크리스트를 정리했습니다. 해외전시회 부스, 해외전시 부스 디자인, 해외전시회 부스 시공, 전시부스 제작업체, CES 부스, 한국 기업 해외전시 참가, 전시부스 트렌드 2027 해외전시회 부스 디자인·시공, 국내 기업이 꼭 알아야 할 7가지 해외 전시회는 참가비, 운송비, 인건비를 합치면 국내 전시보다 훨씬 큰 투자입니다. 부스가 방문객의 눈길을 끌지 못하면 그 비용은 그대로",
+   "publishedAt": "2026-12-02T02:16:57.000Z",
+   "sha256": "f232e5c1a0bdf9dd2ae749f6b410c394cdd7b1d19bb690d61d3e76d859cdbe2f",
+   "phash": "0000001001e806c406c2f7c0f32690a6a3b13528e70ccae4219625920d247a42",
+   "color": [
+    111,
+    134,
+    162
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "7506b88f-08ae-4649-b881-c0f188dd1584",
+   "title": "CES 2027부터 미국 전시회 부스 시공까지, 지금 준비해야 할 10가지",
+   "url": "https://kjoung99.tistory.com/468",
+   "image": "https://blog.kakaocdn.net/dn/blLGij/dJMcab7HCA1/VhAKmHfw5FJbkBxOHzwAkk/img.jpg",
+   "source": "부스 시공 블로그",
+   "category": "미분류",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "해외전시회 참가를 앞두고 가장 먼저 떠오르는 고민은 \"어떤 부스를, 누구와, 얼마에 만들 것인가\"입니다. 이 글에서는 해외전시부스 제작업체 를 고르는 기준과 2027년 부스 트렌드, 비용 구성, 준비 일정을 정리했습니다. 해외 전시부스 디자인·제작·시공을 맡아온 **ELDORA(엘도라)**의 경험을 바탕으로 썼습니다. 1. 지금 시작해야 하는 이유: CES 2027 전시부스 CES 2027은 내년 1월 미국 라스베이거스에서 열립니다. 참가를 앞둔 기업이라면 지금이 부스 디자인을 확정하고 제작에 들어가야 하는 시기입니다. CES 20",
+   "publishedAt": "2026-12-01T02:27:58.000Z",
+   "sha256": "c04c5e6197d1f27f7acbe3bd09b6c7f47688f12e2adf7fdd2a25d4ef37d67edc",
+   "phash": "000000001001cc4cd004e624e48cc994ecedc8b0549158941ce7d0c382910d01",
+   "color": [
+    109,
+    126,
+    154
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "a16c31ed-5987-409a-a717-c96bf4cc254f",
+   "title": "해외전시부스 디자인·제작·시공 | BIO USA 2026 POSTECH 미국전시부스 (ELDORA)",
+   "url": "https://kjoung99.tistory.com/467",
+   "image": "https://blog.kakaocdn.net/dn/d1ui3a/dJMcaiFOHqv/YE8M3mJiA2DVdEEJgYemf1/img.png",
+   "source": "부스 시공 블로그",
+   "category": "미분류",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "메타 설명: 미국 BIO USA 2026에서 POSTECH 해외 전시부스를 디자인부터 현지 제작, DEMO, 시공까지 진행한 엘도라의 해외부스 제작 사례입니다. 해외전시부스, 디자인부터 현지 시공까지: BIO USA 2026 POSTECH 부스 제작 사례 BIO USA 2026 전시회 개요 행사명: BIO International Convention (BIO USA 2026) 기간: 2026년 6월 22일~25일 장소: 미국 캘리포니아 샌디에이고 컨벤션센터 주최: BIO(Biotechnology Innovation Organizat",
+   "publishedAt": "2026-12-01T02:14:27.000Z",
+   "sha256": "48488bcafa0292b24ef35494c3bdc6b0c49e590f37a081493b2604cd78402d52",
+   "phash": "d9979231b29f018c43accacf938c9187918331819d4d9d690dc99f8b95c965e1",
+   "color": [
+    111,
+    88,
+    86
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "c8cafe5a-bc0f-44d2-b83b-27894b61e3e1",
+   "title": "중앙대학교 로비 트러스월 설치 시공현장",
+   "url": "https://blog.naver.com/seouladcom88/224504161542",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfNzMg/MDAxNzk2MzY2MTY0NDg5.DwjnaHkB6m5xdko2OWa6-PvM87Od5wKccq2QQEt0UTog.t2IWacQMwYyFmwgv-_OB4AeI-gzLJHIP2NugH2GaFqIg.PNG/image.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "트러스부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요 서울부스애드컴입니다! 이번 현장은 학교 내부 로비 공간에 트러스월을 설치했습니다 사용 소재 사용된 부스 모델은 렌탈 소재인 트러스입니다 희망 사이즈에 맞춰 최대한 비슷하게 작업 가능하며 블랙 색상도 보유중입니다 시공 완료 사진 중앙대학교 로비 전체 설치된 트러스 모습입니다 넓은 공간에 여러 구조물이 배치된 모습을 확인할 수 있을겁니다! 구성1. 트러스 백월 부스 참가자들이 개별적으로 사용할 수 있도록 별도 트러스월을 설치하고 각 구역 앞에는 블록테이블을 배치했습니다 트러스는 출력물 내경거치로 출력물을 설치했고 테이블은 비",
+   "publishedAt": "2026-12-07T00:00:00.000Z",
+   "sha256": "fe76cdb95e2c020e19bf4a9539128c79271119be01fb13a1a3421a42acad3b9c",
+   "phash": "66a499668f60e3036c270661112730da667a6475186698661307032307000f00",
+   "color": [
+    122,
+    111,
+    99
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "e964cf96-6bb4-4959-94a3-cd43a6e89ee4",
+   "title": "킨텍스 | 로보월드 | 트론 시공 사례",
+   "url": "https://blog.naver.com/seouladcom88/224503759194",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDRfMTg0/MDAxNzk2MzUxMDc5NTI3.pjc7GVTowXQWYzKNUm3CjOxI0t4pufpkr8VSXwBtTzMg.NlL0TdCtC3esHLwPz4l08IJ0uuM79-sKZHmmNs3sXrgg.PNG/image.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 서울부스애드컴입니다. 오늘은 11/4(수)~07(토)까지 킨텍스에서 진행되었던 2026 로보월드 행사에 참여한 '트론' 부스를 소개해드리겠습니다. 목공 4부스로 제작되었으며, 테이블마다 각 제품군을 소개할 수 있는 영상 장비와 아크릴 꽂이를 배치하였습니다. 로고는 눈에 더 띌 수 있게 잔넬로 제작되었으며, 백월 그래픽 내부에는 조명을 넣어 밝게 비췄습니다. 바닥은 남색 계열의 카페트로 시공하여 포인트 색상을 살렸습니다. 각 테이블마다 문짝, 백월에는 창고를 넣어 수납공간의 활용도가 높았습니다. 창고 공간에는 옷걸이를 렌",
+   "publishedAt": "2026-12-04T02:37:10.000Z",
+   "sha256": "489ae0bd93936f7050a3196c72d55cc6c19279616c6dba19f14010047fce70f6",
+   "phash": "f807d8074d1319bdd82e600e4cb6e4bec6deca2ecb2ccb1dd141b962b972f8c0",
+   "color": [
+    117,
+    118,
+    121
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "a5e0f468-7993-4d71-8d3e-4954450485aa",
+   "title": "킨텍스 | 사회연대경제박람회 | 팀커넥티브 시공 사례",
+   "url": "https://blog.naver.com/seouladcom88/224501486897",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDJfMjUz/MDAxNzk2MTk5MDIxMjEx.CN-PEo968_oho2mbdqbzXmQwyz0gkvPWqr5ID5WmYw4g.zUtK1DNZk6Lz1r4Wqz17zcXvFqHkMysyb6tO3BPZccwg.PNG/image.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요 :) 서울부스애드컴입니다. 오늘은 2026년 11월 27일부터 29일까지 킨텍스 제1전시장에서 진행된 사회연대경제박람회 행사에 참여한 부스를 소개드리겠습니다. 팀커넥티브에서는 독립6부스로 참여하였으며 목공부스로 제작되었습니다. 부스 형태가 귀엽지 않은가요~? 지붕 모양의 형태로 디자인하였으며 포인트 컬러인 노랑색이 눈에 띄는 부스입니다. 실제 시공 사진으로 확인해보실까요~?? 부스 내부는 실사 출력물을 활용해 공간을 꾸며주었습니다. 지붕이 있는 구조인 만큼 내부에 그림자가 생길 수 있는 부분까지 고려하여 레일등의 위치와 ",
+   "publishedAt": "2026-12-03T02:00:00.000Z",
+   "sha256": "7929935a1d706f9c6fd0c0de44ea169ed1746da157a13d2dba8038c9233e9480",
+   "phash": "fe3c3f1d27e758f33c9d78d75a52725052547a4ddc5de47c78505c744e7449d0",
+   "color": [
+    170,
+    168,
+    161
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "d3b22d16-41e2-4d73-bb32-39e1211f9c09",
+   "title": "브랜드의 컬러를 담은 유한킴벌리 전시부스 디자인 ㅣ병원수술간호사회",
+   "url": "https://blog.naver.com/seouladcom88/224498531851",
+   "image": "https://blogthumb.pstatic.net/MjAyNjExMzBfMTIz/MDAxNzk2MDI3NjIxMDQy.muESCTHAqUuHcNzbt1zyI3nY3SuoW6XVbQBgSwH447wg.FQJY7IBFwJeyNmKvh_SU0w9S3umwrMD4CU9JORf9JBcg.PNG/%C0%AF%C7%D1%C5%B4%B9%FA%B8%AE_%C8%FA%B4%F5%BD%BA_%C0%FC%BD%C3_%BA%CE%BD%BA.png?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "summary": "안녕하세요~!! 서울부스애드컴입니다 오늘 소개해 드릴 부스는 2026.11.07(토)에 킨텍스에서 진행된 '병원 수술간호사회'의 '유한킴벌리' 부스를 소개해 드리겠습니다! 유한킴벌리는 부스는 8250*9000, 9부스 크기로 전광판과 제품들을 진열할 진열장을 요청하셨었습니다. 유한킴벌리는 원래 간단한 블록월 형태로 나가는 경우가 많았었는데 이번에는 색다른 형태로 나가고 싶다고 하셨었습니다! 브랜드 아이덴티티를 강조하기 위해 로고 컬러와 유사한 하늘색 계열의 와이드 조명을 적용하였으며, 부스 곳곳에 포인트 컬러를 활용하여 통일감을 줬",
+   "publishedAt": "2026-11-30T08:41:40.000Z",
+   "sha256": "1bed56bc89fa9688505c48118afc047ace2e2ca6dd600dc5df7ee73423314e31",
+   "phash": "f1077d271c3b549fcc21ec0ea58eb18e612c61b6309b01df407e10bd0c33026f",
+   "color": [
+    114,
+    120,
+    125
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "1ec52511-2253-48ef-8009-d46bfa5006d0",
+   "title": "세이지 비욘드 Sage Beyond, 미래에셋증권",
+   "url": "https://tuktak.kr/portfolio-item/%ec%84%b8%ec%9d%b4%ec%a7%80-%eb%b9%84%ec%9a%98%eb%93%9c-sage-beyond-%eb%af%b8%eb%9e%98%ec%97%90%ec%85%8b%ec%a6%9d%ea%b6%8c/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/05/portfolio-4693-01-768x591.webp",
+   "source": "뚝딱제작소",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "publishedAt": "2026-05-22T05:04:53.000Z",
+   "sha256": "fa34eda05e8ff5ad54401b362dc2c7cf9e2d77838cc3eb571d2f1e21848367fa",
+   "phash": "ffceffcbf7d8f7d9f7c9fe99499a7098a059c4fb54fe297bc93e407e24fcc5ed",
+   "color": [
+    124,
+    96,
+    63
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "54b16743-c474-40d9-9b6c-3d2cd84aee42",
+   "title": "2026 대한민국원자력대전, 창원 세코 부스 동선을 나눈 이유",
+   "url": "https://d-onworks.com/portfolio/project-5b2ab910-mx75ebf6",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_11_18_5b2ab910-55df-4b9e-9469-198f277a0093/images/photo1_20261118_654146.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "329c46e5e7a3fb4813d63bd385e3f6e47823f941f6faf26303f0f7f05b9c36b8",
+   "phash": "38ee2c894cdc4d6c6ccc8f4c6b6a6b6a6f6c4fac0b6c0f6e2de62c871caf1c8f",
+   "color": [
+    126,
+    126,
+    132
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "fd9a8c45-4c84-4de2-a9e7-8a4431f5a49f",
+   "title": "국립부경대학교 전공 박람회, 구역색과 안내판으로 길을 찾는 이유",
+   "url": "https://d-onworks.com/portfolio/project-e9ff9258-mx73c3ji",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_11_02_e9ff9258-aaba-4f9d-8916-99c0b1ce48bd/images/photo2_20261103_410265.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-07T01:18:08.274Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "da68708243c20f6d468ba3a8878d65515739424c0b0e6af65354aa8cbf6e78fa",
+   "phash": "9c902062232693669a76ae6cb72cb3369334b33428e4bcc6bc4621cee983b6c8",
+   "color": [
+    86,
+    104,
+    100
    ],
    "hashAlgo": "dhash256"
   }
