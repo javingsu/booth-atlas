@@ -1,7 +1,7 @@
 {
  "version": 2,
- "revision": 106,
- "updatedAt": "2026-12-07T01:18:08.274Z",
+ "revision": 107,
+ "updatedAt": "2026-12-14T01:44:43.142Z",
  "migratedFrom": {
   "origin": "https://booth-atlas-studio.brawnylyric38.chatgpt.site",
   "exportedAt": "2026-11-14T18:37:23.155Z",
@@ -45,15 +45,15 @@
    "name": "네이버 RSS · epicdesigngroup_01",
    "url": "https://rss.blog.naver.com/epicdesigngroup_01.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 59,
-   "newThisRun": 1
+   "count": 61,
+   "newThisRun": 2
   },
   {
    "name": "네이버 RSS · lf-exhibition",
    "url": "https://rss.blog.naver.com/lf-exhibition.xml",
    "status": "공개 RSS 확인 · 이미지가 없으면 원문 링크",
-   "count": 13,
-   "newThisRun": 5
+   "count": 17,
+   "newThisRun": 4
   },
   {
    "name": "네이버 RSS · dimca",
@@ -66,8 +66,8 @@
    "name": "부스 시공 블로그",
    "url": "https://kjoung99.tistory.com/rss",
    "status": "공개 RSS 확인",
-   "count": 11,
-   "newThisRun": 3
+   "count": 12,
+   "newThisRun": 1
   },
   {
    "name": "EX Booth",
@@ -80,8 +80,8 @@
    "name": "전시기획틈",
    "url": "https://www.exteum.com/",
    "status": "공개 포트폴리오 확인",
-   "count": 38,
-   "newThisRun": 0
+   "count": 39,
+   "newThisRun": 1
   },
   {
    "name": "Blue Point",
@@ -101,8 +101,8 @@
    "name": "네이버 RSS · seouladcom88",
    "url": "https://rss.blog.naver.com/seouladcom88.xml",
    "status": "공개 RSS 확인 · 서울부스애드컴",
-   "count": 63,
-   "newThisRun": 4
+   "count": 64,
+   "newThisRun": 1
   },
   {
    "name": "프로디자인그룹",
@@ -115,14 +115,14 @@
    "name": "뚝딱제작소",
    "url": "https://tuktak.kr/",
    "status": "공개 포트폴리오(WordPress) 확인",
-   "count": 31,
-   "newThisRun": 1
+   "count": 36,
+   "newThisRun": 5
   },
   {
    "name": "디온웍스 · 허니콤보드 부스",
    "url": "https://d-onworks.com/portfolio",
    "status": "공개 포트폴리오 확인",
-   "count": 67,
+   "count": 69,
    "newThisRun": 2
   },
   {
@@ -184,6 +184,13 @@
   }
  ],
  "runs": [
+  {
+   "at": "2026-12-14T01:44:43.142Z",
+   "added": 16,
+   "updated": 0,
+   "total": 575,
+   "errors": []
+  },
   {
    "at": "2026-12-07T01:18:08.274Z",
    "added": 16,
@@ -13293,6 +13300,401 @@
     86,
     104,
     100
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "7c8ca313-0597-49d2-9f1c-42299a61546b",
+   "title": "ASLS 대미레 코엑스 전시부스 제작｜JSK바이오메드·멀츠·비올&리브사이언스 LED 목공부스 시공 사례 / 에픽디자인그룹",
+   "url": "https://blog.naver.com/epicdesigngroup_01/224510037815",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMjE2/MDAxNzk2ODAxMTY5ODI3.Am2KugXJGnt-j_AyPqTFE-zEJv_y5P6o9hmXAJ5NDyEg.nw4zNQRTHalUVWa8F46a4zNM1EwGsS8bGR7yoCbkKBQg.JPEG/KakaoTalk_20261106_214010051_03.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "전시디자인 및 인테리어 전문 업체 (주)에픽디자인그룹입니다. 이번 포스팅에서는 코엑스에서 진행되었던 ASLS 대미레에서 에픽디자인그룹이 제작한 전시부스 시공 사례를 소개합니다. 이번 행사에는 다양한 의료/미용 관련 브랜드가 참여했으며 브랜드마다 고유한 이미지와 제품 특성을 살린 전시 공간을 구성했습니다. JSK바이오메드 에픽디자인그룹이 제작한 부스 중에 오늘 먼저 소개할 부스는 JSK바이오메드와 멀츠, 비올&리브사이언스입니다. 세 부스 모두 목공 구조물을 기본으로 대형 LED 화면과 조명 요소를 적용해 브랜드의 특징을 시각적으로 전",
+   "publishedAt": "2026-12-09T07:30:13.000Z",
+   "sha256": "ef7f90857260a5ae1e065caf5a978dc31c9f46b87bdd0f8ec6c3f963ff517b3c",
+   "phash": "734404ce6023395230fc32663266326a90629626e766e1c61e8527f433ff3163",
+   "color": [
+    105,
+    77,
+    60
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "77eeede7-7005-4824-9b3a-799b6243d25f",
+   "title": "H2MEET 2026 범한퓨얼셀 전시부스 제작｜수소 연료전지 기술과 브랜드 이미지를 담은 대형 목공부스 디자인 및 시공 사례",
+   "url": "https://blog.naver.com/epicdesigngroup_01/224507390550",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDdfMjA5/MDAxNzk2NjI4NzczNjIw.OMauoOz_xtDdneQsFKsLKt4Cdu6HVuyPnnuKJ1O0PVMg.4APhd1e3fdSFDsbdyIZ9iJo1kfiUU0uftRpRYNialOkg.JPEG/KakaoTalk_20261104_083650799_10.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "전시디자인 및 인테리어 전문 업체 (주)에픽디자인그룹입니다. 이번 포스팅에서는 H2MEET 2026에서 제작한 범한퓨얼셀의 전시부스 사례를 소개합니다. 수소 산업 분야의 다양한 기업과 기술을 만날 수 있는 전문 전시회로 범한의 수소 연료전지 기술과 주요 사업 분야를 소개하는 공간을 마련했습니다. H2MEET은 수소 생산과 저장, 운송, 활용 등 수소 산업 전반의 기술과 제품을 선보이는 전시회입니다. 국내외 기업과 관계자들이 참여해 기술을 소개하고 비즈니스 네트워크를 형성하는 자리인 만큼 기업의 기술력과 브랜드 이미지를 효과적으로 전",
+   "publishedAt": "2026-12-07T07:36:42.000Z",
+   "sha256": "5fb323fa5f7e02dfe348d30b4b9cc97741304afef443d8c2eb104904a629aeef",
+   "phash": "4be6336cccbbc2333a5317c8c4fb9293b31bb313c3a38e999c8e67ee86130d3c",
+   "color": [
+    96,
+    96,
+    97
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "28b9a4ca-2991-445b-b30e-3f7eddf76b97",
+   "title": "목공부스 디자인ㆍ시공 사례 ｜COEX SEMICON Korea 2025 니콘 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224512294849",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMTFfOTYg/MDAxNzk2OTU4ODc3NzUz.nfND3xWBYrXJA4n8RGhl3hRoWF7WD5wqt5QsFwLfpeEg.EoZrNTwv-psasobDVN1ktjbqLCFzrcbHH7oZpiGuh1Mg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 반도체·산업기술 전시회에 참가할 때는 기업의 이름을 알리는 것과 함께, 제품과 기술을 어떤 순서로 보여줄지 고민하게 됩니다. 특히 대형부스는 영상, 장비, 기술 자료, 상담 공간이 함께 들어가기 때문에 각 요소의 위치와 역할을 정리하는 일이 중요합니다. 이번에 소개할 현장은 SEMICON Korea 2025 니콘(Nikon) 홍보관입니다. 화이트와 옐로 컬러를 중심으로 입체적인 상부 구조와 영상 전시 공간을 구성한 대형 목공부스입니다. 전시 정보 행사명",
+   "publishedAt": "2026-12-11T03:21:41.000Z",
+   "sha256": "6ec4368973328c471c7500e742ae3f92f501585b8dd49ec87d38614a41aaa101",
+   "phash": "927ee1f2f9c2afd48fe719e729c948f16d9c689cab9e4d9a0b981918f108f81e",
+   "color": [
+    119,
+    109,
+    96
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "b70b4f4a-1f81-4329-b581-efc0cf4e442b",
+   "title": "블럭부스 디자인ㆍ시공 사례 ｜EXCO 2026 Preview in Daegu 한국섬유개발연구원 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224511143905",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMzAw/MDAxNzk2ODc4NjI4NTg0.yo5DVQwAxLE5OAcFdMRXjBfUuPqgJ-RIUKxkl3xko38g.1geJhfljhZg-rwspWhDtas-ayUZhFqGd2weByM3QvUcg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 여러 기업의 제품과 연구 성과를 한자리에서 소개하는 홍보관은 전체를 하나로 묶어주는 디자인과 개별 전시 공간의 구분이 모두 필요합니다. 원단과 의류, 산업용 소재처럼 전시물의 형태가 다양하다면 각 제품에 맞는 진열 방식도 함께 고려해야 합니다. 이번에 소개할 부스는 프리뷰 인 대구 2026(Preview in Daegu 2026)의 한국섬유개발연구원(KTDI) 홍보관입니다. 네이비와 화이트를 중심으로 주제별 전시, 기업별 제품 소개, 상담 공간을 구성한",
+   "publishedAt": "2026-12-10T05:04:07.000Z",
+   "sha256": "8f98e6647a804339af182cfbb963c5eaddf270b8c72e27847dd7643d018787db",
+   "phash": "6293c813f873bdb326e6e6468666174956431e59053923c46b070a64c3e46344",
+   "color": [
+    116,
+    116,
+    119
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "1a711a6f-0c98-4859-bd45-47b6006e4757",
+   "title": "목공부스 디자인ㆍ시공 사례 ｜EXCO 2024 대한민국국제농기계자재박람회 스마트팜국가표준체험관",
+   "url": "https://blog.naver.com/lf-exhibition/224510032481",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDlfMTEx/MDAxNzk2ODAwNzA2MTM4.iUw4o-KKmdk1PXRLIgAKklWKoLMoFxzdQbur6nOS07kg.4jfaHKkX9si4J-cQQnDWn4Al1Q-GjApLAxHUjVqR7u8g.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 전시부스 디자인·시공 전문기업 리틀포레스트입니다. 기술을 소개하는 전시 공간에서는 설명 자료와 실물을 어떻게 연결해 보여줄지가 중요합니다. 특히 체험관은 방문객이 전시 내용을 살펴보고 직접 경험할 수 있도록, 공간의 구성과 안내 방식이 함께 준비돼야 합니다. 이번에 소개할 현장은 2024 대한민국 국제농기계자재박람회의 스마트팜 국가표준체험관입니다. 나뭇결이 드러나는 외관과 짙은 그린 컬러를 조합하고, 기자재 전시와 정보 안내 공간을 구성한 대형 목공부스입니다. 전시 개요 전시회: 2024 대한민국 국제농기계자재박람회 기",
+   "publishedAt": "2026-12-09T07:26:37.000Z",
+   "sha256": "e97b2eb363f1b70954defedde2372640a7a33dfe3d22b840c5455f4822f0e1dd",
+   "phash": "72d9d59ce61ef8d3f6c38ac01fe431c6b1d0579907db06d9d8bcd836dc76fc36",
+   "color": [
+    127,
+    127,
+    124
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "19bd23e0-8ea9-40e3-8fd9-0c835ae0e5c6",
+   "title": "블럭부스 디자인ㆍ시공 사례 ｜EXCO 2024 대한민국 전기산업엑스포 보국전기산업 홍보관",
+   "url": "https://blog.naver.com/lf-exhibition/224507405182",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMDdfODYg/MDAxNzk2NjI5MjE3MDkz.OEixEblKKIFmLHC1gmv5YR6n445f3J5bubl6zGWr_u8g.7ED5-fjahbingha1_fs4RWr-A_9corxh4YrcQfe6dfIg.JPEG/1.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 시선이 머물고, 브랜드가 기억되는 공간을 만드는 리틀포레스트입니다. 큰 장비를 전시하는 부스는 제품이 들어갈 자리와 방문객이 머물 공간을 함께 고려해야 합니다. 실물을 가까이에서 살펴보고, 관련 정보를 확인한 뒤 상담으로 이어질 수 있도록 배치하는 것이 중요합니다. 이번에 소개할 현장은 2024 대한민국 전기산업엑스포(EPEK 2024)의 보국 홍보관입니다. 화이트와 오렌지를 중심으로 실물 장비 전시와 기업 소개, 상담 공간을 구성한 4부스 규모의 블럭부스입니다. 전시 정보 전시회: 2024 대한민국 전기산업엑스포(EP",
+   "publishedAt": "2026-12-07T07:47:06.000Z",
+   "sha256": "0615059d6a9c2c5b07b5c65cfe2e0ea04ed613e91b091f7f91e252a4969a9c02",
+   "phash": "d4acc76e83cf904db20cf3ced2fd56750624c64c40e843facb9b929f1297809a",
+   "color": [
+    148,
+    142,
+    137
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "82638f44-156f-4eb3-a602-865f3e9669b3",
+   "title": "코엑스 제84회 프랜차이즈 창업박람회 부스 디자인 및 시공 사례: 지구커피(JEEGOO COFFEE)",
+   "url": "https://kjoung99.tistory.com/471",
+   "image": "https://blog.kakaocdn.net/dn/3lgCI/dJMcafJfo7q/tKe5qwknXzCmuX3jMzBtik/img.jpg",
+   "source": "부스 시공 블로그",
+   "category": "목공부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "행사명 제84회 프랜차이즈 창업박람회 (COEX) 클라이언트 지구커피 (JEEGOO COFFEE) - 카페 프랜차이즈 본사 디자인 및 시공 (주)엘도라 (ELDORA) / www.eldora.co.kr 주요 공법 시스템부스 및 곡선 목공 결합 하이브리드 부스제작·부스시공 1. 프로젝트 배경: COEX전시회에서의 프랜차이즈 브랜드 차별화 전략 서울 코엑스(COEX)에서 개최된 제84회 프랜차이즈 창업박람회 는 국내외 유망 프랜차이즈본사와 예비 창업자들이 직접 만나 가맹상담을 진행하는 핵심 비즈니스 플랫폼입니다 . 특히 경쟁이 치열한 ",
+   "publishedAt": "2026-12-08T03:10:46.000Z",
+   "sha256": "2ad016ed7bd156d554f1db617381fc0960cbc5a1ad9a37cbbcdbb179e00ebda8",
+   "phash": "485cc670c58304c7cdeb0d904c33c8134a0dca6c48daaa1ec63841b0625f649a",
+   "color": [
+    138,
+    121,
+    101
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "b84ebe9d-5d5d-4ace-bf65-fc2212d44d32",
+   "title": "블럭 I 인천스마트시티 테크컨퍼런스",
+   "url": "https://www.exteum.com/",
+   "image": "https://cdn-saas-web-116-121.cdn-nhncommerce.com/booth378_godomall_com/data/goods/tmp/1000000595_main_056.jpg",
+   "source": "전시기획틈",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "sha256": "2dadcdfd798d6feef94f1e9a9080d83e39ddf0a70456cc4dcc250091a37c1013",
+   "phash": "667226c660e24ade56cc46bc4e3c549974db44da64db44d766d874db6ecc5acc",
+   "color": [
+    111,
+    111,
+    117
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "dacebca2-9275-4c10-ae43-2c1be84f55d4",
+   "title": "코엑스 | 서울국제유아교육전 | 잉글리시에그 시공 사례",
+   "url": "https://blog.naver.com/seouladcom88/224510813163",
+   "image": "https://blogthumb.pstatic.net/MjAyNjEyMTBfMjMz/MDAxNzk2ODYzNDQ2NDE5.pujeYW7-T754XjAJtyRUmOHnpdf0tn0cQ_NnLqNGqMYg.SSLMOX8hUA2UlaLUD6blDDMZf4yAl1x_f9KgaG-cIf8g.JPEG/0_09jUd018svcwmgk8oxfxz87_1hb5m4.jpg?type=s3",
+   "source": "네이버 블로그",
+   "category": "블럭부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "summary": "안녕하세요. 서울부스에드컴입니다. 오늘은 2026년 11월 19일부터 22일까지 총4일간 코엑스에서 진행된 서울국제유아교육전&키즈페어 2026행사에 참여한 부스를 소개드리겠습니다. 이번 행사에 참여한 기업은 잉글리시에그라는 기업입니다. 블럭부스로 진행하였으며, 25부스 크기의 대형 부스로 진행되었습니다. 어떻게 제작되었는지 조감도 먼저 확인해볼까요? 어린이들의 관심을 끌수 있게 외벽은 동물원 컨셉으로 진행되었으며 대형 전광판을 입구 앞 뒤로 배치하여 관람객들의 눈에 띄는 부스로 설계하였습니다. 체험존과 부스 내부는 겨울 동물원 컨셉",
+   "publishedAt": "2026-12-10T00:50:26.000Z",
+   "sha256": "381407eddcd193f31620deeef671feb5748d7b0301a525c956612a2e6f17a32b",
+   "phash": "29152335c5364b304a514a4648b478b7c8a66669655864de30cec0d5887480f8",
+   "color": [
+    121,
+    124,
+    125
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "6d2e157f-6db9-4039-ab43-071a721cab77",
+   "title": "ASPS 2026, 차세대지능형반도체사업단",
+   "url": "https://tuktak.kr/portfolio-item/asps-2026-%ec%b0%a8%ec%84%b8%eb%8c%80%ec%a7%80%eb%8a%a5%ed%98%95%eb%b0%98%eb%8f%84%ec%b2%b4%ec%82%ac%ec%97%85%eb%8b%a8/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/12/20260824_01-1600x1231.webp",
+   "source": "뚝딱제작소",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "publishedAt": "2026-12-14T01:41:41.000Z",
+   "sha256": "4514a93febf4b491631017e1da8ba01875693286ddcb99ec6da5aba2dc0590bb",
+   "phash": "95a8d4d12c471cc61ab01de1194f0a491a411d111901924df0351c31843d861d",
+   "color": [
+    108,
+    111,
+    114
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "c1d6fb9a-39de-439a-8147-66543638fe2c",
+   "title": "2026 하반기 IBK 창공 데모데이, IBK기업은행",
+   "url": "https://tuktak.kr/portfolio-item/2026-%ed%95%98%eb%b0%98%ea%b8%b0-ibk-%ec%b0%bd%ea%b3%b5-%eb%8d%b0%eb%aa%a8%eb%8d%b0%ec%9d%b4-ibk%ea%b8%b0%ec%97%85%ec%9d%80%ed%96%89/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/12/20261106_03-1600x1231.webp",
+   "source": "뚝딱제작소",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "publishedAt": "2026-12-11T06:42:41.000Z",
+   "sha256": "c8f10cb6810c30edf46b9ce2a309f71533c2343dbe08080220cf8d7216f3be8c",
+   "phash": "07073c16709604871556109609071b271bd70987138f065710e7d44798073c47",
+   "color": [
+    156,
+    158,
+    157
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "d2a2ea4a-c2b5-461a-bcb1-688bd2ad69c9",
+   "title": "프리뷰 인 서울 2026, 하이멜",
+   "url": "https://tuktak.kr/portfolio-item/%ed%94%84%eb%a6%ac%eb%b7%b0-%ec%9d%b8-%ec%84%9c%ec%9a%b8-2026-%ed%95%98%ec%9d%b4%eb%a9%9c/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/12/20260818_01-1600x1231.webp",
+   "source": "뚝딱제작소",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "publishedAt": "2026-12-11T05:02:25.000Z",
+   "sha256": "cd7c6eaacb7c2f4f40752c015656701fa9f6bc194308cadcc78dc0028c4de29b",
+   "phash": "25b30d9fc23c277b152b9cef9cea9ceed8ecd12bd433f033e412c139e53ca538",
+   "color": [
+    112,
+    111,
+    109
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "781aee1d-bee9-450c-93cd-5a4bd5612edf",
+   "title": "나스닥×TIGER ETF 세미나, 미래에셋자산운용",
+   "url": "https://tuktak.kr/portfolio-item/%eb%82%98%ec%8a%a4%eb%8b%a5xtiger-etf-%ec%84%b8%eb%af%b8%eb%82%98-%eb%af%b8%eb%9e%98%ec%97%90%ec%85%8b%ec%9e%90%ec%82%b0%ec%9a%b4%ec%9a%a9/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/12/20260819_01-1600x1231.webp",
+   "source": "뚝딱제작소",
+   "category": "컨퍼런스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": false,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "publishedAt": "2026-12-11T02:18:09.000Z",
+   "sha256": "5ab14ff940cb07212abc359103c9eeaee5773e0e6605026a9c5ab0377b569997",
+   "phash": "0dd11dbe1dba80fe803e841e801e303e303f2c3f283e841e803b883c2c3cb83c",
+   "color": [
+    74,
+    86,
+    96
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "56d1191a-4345-4b7d-9b83-8ee4ed83adb6",
+   "title": "KHF 2026, 아크릴",
+   "url": "https://tuktak.kr/portfolio-item/khf-2026-%ec%95%84%ed%81%ac%eb%a6%b4/",
+   "image": "https://tuktak.kr/wp-content/uploads/2026/08/아크릴_01-1600x1231.webp",
+   "source": "뚝딱제작소",
+   "category": "기본부스",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "publishedAt": "2026-12-10T07:01:46.000Z",
+   "sha256": "c3ed67b9dc1533e776bc694d04b940e64187ffebc14be68992bd57fd12471be2",
+   "phash": "d2936e333b521ba6029a25a2e232ea328a32092c0aac40ad78ad4fed4fec01cc",
+   "color": [
+    111,
+    117,
+    136
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "53343b53-00fa-44dc-9eca-aa30ca523695",
+   "title": "박람회 부스 제작, 동대구창업허브센터 전시 가벽을 나눈 이유",
+   "url": "https://d-onworks.com/portfolio/project-b9be5e42-mxml0059",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_12_07_b9be5e42-1dce-4be6-bee2-5cbed9ee0641/images/photo1_20261207_515558.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "e455b5e8a35bf81d9983567cd5209340b542058e5195b2c69c51705bf49083b2",
+   "phash": "a060a00db010c012c111c1b38126902c928d100c000c60330696006172697268",
+   "color": [
+    131,
+    130,
+    131
+   ],
+   "hashAlgo": "dhash256"
+  },
+  {
+   "id": "62d949c6-420f-4f52-9f3a-448fe9e1885d",
+   "title": "허니콤보드 전시월, 주문제작·가격을 현장부터 살피는 이유",
+   "url": "https://d-onworks.com/portfolio/project-96459762-mxe1caim",
+   "image": "https://spamcydtxzuelpsjbvkp.supabase.co/storage/v1/object/public/hr-blog/2026_12_07_96459762-1ddd-4c64-9436-2d2674ad3f9d/images/photo4_20261207_523506.jpg",
+   "source": "디온웍스",
+   "category": "복합·기타",
+   "tags": [],
+   "note": "",
+   "favorite": false,
+   "manual": false,
+   "review": true,
+   "createdAt": "2026-12-14T01:44:43.142Z",
+   "separateFrom": [],
+   "categoryFrom": "source",
+   "sha256": "1d72edf862665581580f904b8907feba47c63bac8aeff8a409004d617c2dc39c",
+   "phash": "d254f074706dc964c17e529e8b37a93b617d037d325912587218e218831f9319",
+   "color": [
+    78,
+    79,
+    104
    ],
    "hashAlgo": "dhash256"
   }
